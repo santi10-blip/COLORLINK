@@ -1,0 +1,343 @@
+[
+  {
+    "id": "prod-1",
+    "slug": "vinilo-superlavable-premium-interior",
+    "name": "Vinilo Tipo 1 Superlavable Ultra-Cover",
+    "tagline": "Pintura base agua antibacterial con alta resistencia a manchas y fricción",
+    "description": "Pintura arquitectónica tipo emulsión vinil-acrílica de máxima lavabilidad para interiores. Formulado con aditivos antibacteriales e inhibidores de moho. Acabado sedoso y uniforme que oculta imperfecciones menores en muros y cielos.",
+    "category": "interior",
+    "basePrice": 38000,
+    "originalPrice": 44000,
+    "rating": 4.9,
+    "reviewsCount": 128,
+    "stock": 85,
+    "images": [
+      "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=800&q=80"
+    ],
+    "finishes": ["mate", "satinado"],
+    "sizes": [
+      { "id": "sz-1", "label": "1 Cuarto (0.94L)", "volumeLiters": 0.94, "priceMultiplier": 1 },
+      { "id": "sz-2", "label": "1 Galón (3.78L)", "volumeLiters": 3.78, "priceMultiplier": 3.4 },
+      { "id": "sz-3", "label": "Cubeta (18.9L / 5 Gal)", "volumeLiters": 18.9, "priceMultiplier": 15.2 }
+    ],
+    "colors": [
+      { "name": "Blanco Nieve Puro", "hex": "#FAFAFA", "code": "KP-100", "family": "neutros" },
+      { "name": "Gris Niebla Nórdico", "hex": "#D8DCE0", "code": "KP-105", "family": "neutros" },
+      { "name": "Arena Caliza Sahariana", "hex": "#E3DAC9", "code": "KP-210", "family": "tierra" },
+      { "name": "Gris Grafito Profundo", "hex": "#383E45", "code": "KP-140", "family": "neutros" },
+      { "name": "Verde Olivo Sereno", "hex": "#808A74", "code": "KP-320", "family": "frios" },
+      { "name": "Azul Cobalto Real", "hex": "#274060", "code": "KP-415", "family": "frios" },
+      { "name": "Terracota Colonial", "hex": "#C26D53", "code": "KP-510", "family": "calidos" }
+    ],
+    "specs": {
+      "rendimientoM2PorLitro": "12 - 14 m²/L a una mano (aprox 45-55 m²/galón a 2 manos)",
+      "tiempoSecadoAlTacto": "30 a 45 minutos",
+      "tiempoSegundaMano": "2 a 3 horas",
+      "diluyente": "Agua potable limpia (máximo 10% para primera mano)",
+      "metodoAplicacion": ["Rodillo antigota de felpa 3/8\"", "Brocha cerda suave", "Pistola Airless"],
+      "superficiesRecomendadas": ["Estuco seco", "Concreto curado", "Placas de Drywall", "Yeso", "Muros interiores"],
+      "garantiaAnos": 5,
+      "lavabilidad": "Excelente",
+      "resistenciaUV": false,
+      "antihongos": true
+    },
+    "featured": true,
+    "isBestSeller": true,
+    "badge": "Más Vendido"
+  },
+  {
+    "id": "prod-2",
+    "slug": "esmalte-poliuretano-anticorrosivo-dual",
+    "name": "Esmalte Sintético Anticorrosivo Dual-Pro",
+    "tagline": "Fórmula 2 en 1: Fondo anticorrosivo + Esmalte brillante de máxima adherencia",
+    "description": "Esmalte a base de resinas alquídicas modificadas con poliuretano e inhibidores activos de óxido de zinc. No requiere imprimación previa sobre hierro o acero limpio. Excelente resistencia a intemperie, aceites y grasas.",
+    "category": "esmaltes",
+    "basePrice": 42000,
+    "originalPrice": 48000,
+    "rating": 4.8,
+    "reviewsCount": 94,
+    "stock": 60,
+    "images": [
+      "https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80"
+    ],
+    "finishes": ["brillante", "satinado", "mate"],
+    "sizes": [
+      { "id": "sz-1", "label": "1 Cuarto (0.94L)", "volumeLiters": 0.94, "priceMultiplier": 1 },
+      { "id": "sz-2", "label": "1 Galón (3.78L)", "volumeLiters": 3.78, "priceMultiplier": 3.5 },
+      { "id": "sz-3", "label": "Cubeta (18.9L)", "volumeLiters": 18.9, "priceMultiplier": 16.0 }
+    ],
+    "colors": [
+      { "name": "Negro Mate Chasis", "hex": "#1A1A1A", "code": "KP-900", "family": "neutros" },
+      { "name": "Blanco Puro Brillante", "hex": "#FFFFFF", "code": "KP-101", "family": "neutros" },
+      { "name": "Gris Máquina Industrial", "hex": "#6C757D", "code": "KP-125", "family": "neutros" },
+      { "name": "Azul Seguridad Brillante", "hex": "#0D6EFD", "code": "KP-450", "family": "vibrantes" },
+      { "name": "Rojo Fuego Carmesí", "hex": "#DC3545", "code": "KP-580", "family": "vibrantes" },
+      { "name": "Amarillo Tráfico / Oruga", "hex": "#FFC107", "code": "KP-610", "family": "vibrantes" },
+      { "name": "Verde Bosque Oscuro", "hex": "#1E4620", "code": "KP-340", "family": "tierra" }
+    ],
+    "specs": {
+      "rendimientoM2PorLitro": "10 - 12 m²/L por mano a 1.5 mils seco",
+      "tiempoSecadoAlTacto": "2 a 3 horas",
+      "tiempoSegundaMano": "8 a 12 horas",
+      "diluyente": "Aguarrás mineral o Thinner sintético (máx 10%)",
+      "metodoAplicacion": ["Brocha cerda natural", "Rodillo espuma epóxica", "Soplete / Pistola convencional"],
+      "superficiesRecomendadas": ["Estructuras metálicas", "Rejas", "Portones", "Maquinaria", "Carpintería metálica y madera"],
+      "garantiaAnos": 7,
+      "lavabilidad": "Excelente",
+      "resistenciaUV": true,
+      "antihongos": true
+    },
+    "featured": true,
+    "isBestSeller": false,
+    "badge": "Anticorrosivo 2 en 1"
+  },
+  {
+    "id": "prod-3",
+    "slug": "impermeabilizante-fibratado-techos-terrazas",
+    "name": "Impermeabilizante Acrílico Fibratado 8 Años",
+    "tagline": "Membrana elástica con microfibras incorporadas que sella grietas y reduce temperatura",
+    "description": "Recubrimiento elastomérico base agua formulado con resinas acrílicas 100% puras y microfibras sintéticas entrelazadas que forman una película continua de alta elongación (más del 300%). No requiere malla de refuerzo en áreas planas. Reduce hasta 6°C la temperatura interior gracias a su alta reflectancia solar en color blanco.",
+    "category": "impermeabilizantes",
+    "basePrice": 62000,
+    "originalPrice": 72000,
+    "rating": 4.95,
+    "reviewsCount": 87,
+    "stock": 45,
+    "images": [
+      "https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
+    ],
+    "finishes": ["mate", "semibrillante"],
+    "sizes": [
+      { "id": "sz-2", "label": "1 Galón (3.78L)", "volumeLiters": 3.78, "priceMultiplier": 3.6 },
+      { "id": "sz-3", "label": "Cubeta (18.9L / 5 Gal)", "volumeLiters": 18.9, "priceMultiplier": 16.5 }
+    ],
+    "colors": [
+      { "name": "Blanco Térmico Reflectivo", "hex": "#F8F9FA", "code": "KP-IMP1", "family": "neutros" },
+      { "name": "Rojo Teja Colonial", "hex": "#9E3D2A", "code": "KP-IMP2", "family": "calidos" },
+      { "name": "Gris Cemento Fibratado", "hex": "#7E8287", "code": "KP-IMP3", "family": "neutros" },
+      { "name": "Verde Frontón", "hex": "#2E6B4E", "code": "KP-IMP4", "family": "frios" }
+    ],
+    "specs": {
+      "rendimientoM2PorLitro": "1 a 1.2 L/m² a 3 manos cruzadas (aprox 16-18 m² por cubeta terminada)",
+      "tiempoSecadoAlTacto": "2 horas",
+      "tiempoSegundaMano": "4 a 6 horas",
+      "diluyente": "Listo para usar (no diluir en manos de acabado)",
+      "metodoAplicacion": ["Cepillo de cerda dura para techos", "Rodillo de felpa gruesa", "Jalador de goma"],
+      "superficiesRecomendadas": ["Losas de concreto", "Tejas de fibrocemento", "Terrazas con pendiente", "Muros medianeros expuestos"],
+      "garantiaAnos": 8,
+      "lavabilidad": "Excelente",
+      "resistenciaUV": true,
+      "antihongos": true
+    },
+    "featured": true,
+    "isBestSeller": true,
+    "badge": "Garantía 8 Años"
+  },
+  {
+    "id": "prod-4",
+    "slug": "pintura-fachadas-hidrorepelente-clima-extremo",
+    "name": "Pintura Acrílica Fachadas Hydro-Shield",
+    "tagline": "Escudo hidrófugo contra lluvia torrencial, hongos, polución y radiación solar extrema",
+    "description": "Pintura para exteriores formulada con tecnología de resina 100% acrílica y nanopartículas de siloxano. Otorga efecto loto (las gotas de lluvia resbalan arrastrando el polvo y suciedad). Máxima retención de color sin decoloración con el paso de los años.",
+    "category": "exterior",
+    "basePrice": 46000,
+    "originalPrice": 52000,
+    "rating": 4.88,
+    "reviewsCount": 112,
+    "stock": 70,
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80"
+    ],
+    "finishes": ["mate", "satinado"],
+    "sizes": [
+      { "id": "sz-1", "label": "1 Cuarto (0.94L)", "volumeLiters": 0.94, "priceMultiplier": 1 },
+      { "id": "sz-2", "label": "1 Galón (3.78L)", "volumeLiters": 3.78, "priceMultiplier": 3.5 },
+      { "id": "sz-3", "label": "Cubeta (18.9L)", "volumeLiters": 18.9, "priceMultiplier": 15.8 }
+    ],
+    "colors": [
+      { "name": "Blanco Hueso Fachada", "hex": "#F4F1EA", "code": "KP-201", "family": "neutros" },
+      { "name": "Gris Urbano Contemporáneo", "hex": "#B0B7BD", "code": "KP-205", "family": "neutros" },
+      { "name": "Ocre Colonial Dorado", "hex": "#CFA052", "code": "KP-220", "family": "calidos" },
+      { "name": "Marrón Moka Tierra", "hex": "#5C4A3E", "code": "KP-240", "family": "tierra" },
+      { "name": "Verde Eucalipto Exterior", "hex": "#697F6B", "code": "KP-315", "family": "frios" }
+    ],
+    "specs": {
+      "rendimientoM2PorLitro": "10 - 12 m²/L a una mano",
+      "tiempoSecadoAlTacto": "1 hora",
+      "tiempoSegundaMano": "4 horas",
+      "diluyente": "Agua limpia (máx 5-10%)",
+      "metodoAplicacion": ["Rodillo rugoso para fachadas", "Brocha para recortar", "Equipo Airless"],
+      "superficiesRecomendadas": ["Revoque o pañete exterior", "Ladrillo a la vista", "Concreto a la vista", "Bloque estructural"],
+      "garantiaAnos": 6,
+      "lavabilidad": "Excelente",
+      "resistenciaUV": true,
+      "antihongos": true
+    },
+    "featured": true,
+    "isBestSeller": false,
+    "badge": "Efecto Hidrorepelente"
+  },
+  {
+    "id": "prod-5",
+    "slug": "epoxico-alto-transito-pisos-industriales",
+    "name": "Recubrimiento Epóxico 100% Sólidos Pisos Pro",
+    "tagline": "Sistema bicomponente autonivelante para pisos industriales, talleres y clínicas",
+    "description": "Sistema epoxi de 2 componentes (Resina A + Endurecedor B) libre de solventes. Resiste impacto severo, montacargas, derrames de químicos, ácidos diluidos y desinfectantes hospitalarios. Acabado vítreo de fácil asepsia y limpieza profunda.",
+    "category": "industriales",
+    "basePrice": 95000,
+    "originalPrice": 110000,
+    "rating": 4.92,
+    "reviewsCount": 43,
+    "stock": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
+    ],
+    "finishes": ["brillante"],
+    "sizes": [
+      { "id": "sz-kit-1", "label": "Kit 1 Galón (A+B)", "volumeLiters": 3.78, "priceMultiplier": 3.8 },
+      { "id": "sz-kit-2", "label": "Kit Cubeta (A+B 18.9L)", "volumeLiters": 18.9, "priceMultiplier": 17.5 }
+    ],
+    "colors": [
+      { "name": "Gris Tráfico Claro", "hex": "#9AA0A6", "code": "KP-EP1", "family": "neutros" },
+      { "name": "Gris Acero Oscuro", "hex": "#4A4D52", "code": "KP-EP2", "family": "neutros" },
+      { "name": "Verde Quirófano Sanitario", "hex": "#3E7B62", "code": "KP-EP3", "family": "frios" },
+      { "name": "Azul Seguridad Industrial", "hex": "#1B4D89", "code": "KP-EP4", "family": "frios" },
+      { "name": "Amarillo Señalización", "hex": "#E0A91B", "code": "KP-EP5", "family": "vibrantes" }
+    ],
+    "specs": {
+      "rendimientoM2PorLitro": "4 - 5 m²/L a 200 micras de espesor",
+      "tiempoSecadoAlTacto": "6 a 8 horas",
+      "tiempoSegundaMano": "Tránsito liviano 24 hrs / Tránsito pesado 72 hrs",
+      "diluyente": "No requiere dilución (100% sólidos)",
+      "metodoAplicacion": ["Llana dentada", "Rodillo de púas desaireador", "Rodillo epoxi pelo corto"],
+      "superficiesRecomendadas": ["Pisos de concreto desbastado", "Bodegas", "Parqueaderos", "Laboratorios", "Talleres mecánicos"],
+      "garantiaAnos": 10,
+      "lavabilidad": "Excelente",
+      "resistenciaUV": false,
+      "antihongos": true
+    },
+    "featured": false,
+    "isBestSeller": false,
+    "badge": "Uso Pesado Industrial"
+  },
+  {
+    "id": "prod-6",
+    "slug": "barniz-marino-filtro-uv-madera",
+    "name": "Barniz Marino Sintético Triple Filtro UV",
+    "tagline": "Protección transparente de alto brillo para maderas nobles interiores y exteriores",
+    "description": "Barniz formulado con absorbedores UV y resinas fenólicas modificadas. Forma una película elástica que acompaña las dilataciones naturales de la madera sin cuartearse ni descascararse frente al sol directo o rocío marino.",
+    "category": "maderas-metales",
+    "basePrice": 39000,
+    "originalPrice": 45000,
+    "rating": 4.85,
+    "reviewsCount": 67,
+    "stock": 55,
+    "images": [
+      "https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80"
+    ],
+    "finishes": ["brillante", "satinado", "mate"],
+    "sizes": [
+      { "id": "sz-1", "label": "1 Cuarto (0.94L)", "volumeLiters": 0.94, "priceMultiplier": 1 },
+      { "id": "sz-2", "label": "1 Galón (3.78L)", "volumeLiters": 3.78, "priceMultiplier": 3.5 }
+    ],
+    "colors": [
+      { "name": "Natural Transparente", "hex": "#D4A373", "code": "KP-BM1", "family": "calidos" },
+      { "name": "Tono Caoba Africano", "hex": "#58181F", "code": "KP-BM2", "family": "calidos" },
+      { "name": "Tono Nogal Oscuro", "hex": "#432818", "code": "KP-BM3", "family": "tierra" },
+      { "name": "Tono Teca Dorada", "hex": "#936639", "code": "KP-BM4", "family": "tierra" }
+    ],
+    "specs": {
+      "rendimientoM2PorLitro": "14 - 16 m²/L por mano",
+      "tiempoSecadoAlTacto": "3 a 4 horas",
+      "tiempoSegundaMano": "12 a 18 horas con lijado suave entre manos",
+      "diluyente": "Aguarrás mineral o Thinner madera (15% mano 1, 5% mano 2)",
+      "metodoAplicacion": ["Brocha cerda fina de pelo de camello o pelo suave", "Pistola convencional"],
+      "superficiesRecomendadas": ["Puertas de madera maciza", "Marcos y ventanas", "Pérgolas y decks", "Mobiliario exterior"],
+      "garantiaAnos": 4,
+      "lavabilidad": "Excelente",
+      "resistenciaUV": true,
+      "antihongos": true
+    },
+    "featured": false,
+    "isBestSeller": false,
+    "badge": "Filtro Solar UV"
+  },
+  {
+    "id": "prod-7",
+    "slug": "kit-profesional-rodillo-bandeja-brochas",
+    "name": "Kit Pintor Profesional Master-Paint 7 Piezas",
+    "tagline": "Todo lo necesario para acabado profesional sin salpicaduras ni desprendimiento de cerdas",
+    "description": "Set profesional completo para aplicación de pinturas vinílicas, esmaltes y barnices. Incluye rodillo antigota microfibra 9\", rodillo mini para esquinas 4\", bandeja reforzada con estrías dosificadoras, 2 brochas premium cerda mixta biselada, espátula inox 2\" y cinta de enmascarar azul 1 pulgada resistente al sangrado.",
+    "category": "accesorios",
+    "basePrice": 32000,
+    "originalPrice": 39000,
+    "rating": 4.96,
+    "reviewsCount": 154,
+    "stock": 120,
+    "images": [
+      "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=800&q=80"
+    ],
+    "finishes": [],
+    "sizes": [
+      { "id": "sz-kit", "label": "Set Completo 7 Piezas", "volumeLiters": 0, "priceMultiplier": 1 }
+    ],
+    "colors": [],
+    "specs": {
+      "rendimientoM2PorLitro": "N/A - Herramienta de aplicación",
+      "tiempoSecadoAlTacto": "N/A",
+      "tiempoSegundaMano": "N/A",
+      "diluyente": "Lavable con agua tibia para vinilos o solvente para esmaltes",
+      "metodoAplicacion": ["Manual ergonómico"],
+      "superficiesRecomendadas": ["Muros lisos", "Cielos rasos", "Rebordes y molduras", "Madera y metal"],
+      "garantiaAnos": 1
+    },
+    "featured": false,
+    "isBestSeller": true,
+    "badge": "Set Esencial"
+  },
+  {
+    "id": "prod-8",
+    "slug": "sellador-fijador-acrilico-superficies-alcalinas",
+    "name": "Fijador Sellador Acrílico Muro-Prime 5 a 1",
+    "tagline": "Imprimante penetrante concentrado que neutraliza la alcalinidad y sella porosidad",
+    "description": "Imprimante de base acuosa concentrado (dilución 1:5 con agua). Penetra profundamente en estucos nuevos, yesos o muros calizos, fijando el polvillo suelto y uniformando la absorción del muro. Aumenta el rendimiento de la pintura de acabado hasta un 30% y evita el desprendimiento prematuro.",
+    "category": "interior",
+    "basePrice": 28000,
+    "originalPrice": 32000,
+    "rating": 4.82,
+    "reviewsCount": 51,
+    "stock": 90,
+    "images": [
+      "https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=800&q=80"
+    ],
+    "finishes": ["mate"],
+    "sizes": [
+      { "id": "sz-1", "label": "1 Cuarto (0.94L)", "volumeLiters": 0.94, "priceMultiplier": 1 },
+      { "id": "sz-2", "label": "1 Galón (3.78L)", "volumeLiters": 3.78, "priceMultiplier": 3.2 },
+      { "id": "sz-3", "label": "Cubeta (18.9L)", "volumeLiters": 18.9, "priceMultiplier": 14.5 }
+    ],
+    "colors": [
+      { "name": "Blanco Translúcido Imprimación", "hex": "#F0F0F0", "code": "KP-PRIME", "family": "neutros" }
+    ],
+    "specs": {
+      "rendimientoM2PorLitro": "20 - 30 m²/L una vez diluido 1:5 (Hasta 100 m² por galón)",
+      "tiempoSecadoAlTacto": "20 minutos",
+      "tiempoSegundaMano": "2 horas antes de aplicar pintura de acabado",
+      "diluyente": "Agua limpia (proporción 1 parte sellador por 3 a 5 de agua)",
+      "metodoAplicacion": ["Rodillo de felpa corta", "Brocha ancha", "Fumigador / Pulverizador"],
+      "superficiesRecomendadas": ["Estucos nuevos con menos de 30 días", "Muros tizados con polvillo", "Placas de yeso-cartón"],
+      "garantiaAnos": 5,
+      "antihongos": true
+    },
+    "featured": false,
+    "isBestSeller": false,
+    "badge": "Concentrado 5:1"
+  }
+]

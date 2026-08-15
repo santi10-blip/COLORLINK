@@ -1,0 +1,7 @@
+{
+  "name": "COLORLINK",
+  "description": "Plataforma integral de venta de pinturas, formulación técnica, cálculo de rendimiento m² y asesoría directa en obra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
